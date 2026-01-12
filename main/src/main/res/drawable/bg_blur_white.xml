@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 半透明白色背景，模拟毛玻璃效果 -->
+    <solid android:color="@color/bottom_nav_bg" />
+    <corners android:radius="@dimen/bottom_nav_corner" />
+</shape>
+
+

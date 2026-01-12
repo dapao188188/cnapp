@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="45dp"
+    android:layout_gravity="bottom"
+    xmlns:tools="http://schemas.android.com/tools"
+    >
+
+    <View
+        android:id="@+id/btn"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_alignParentRight="true" />
+
+    <ImageView
+        android:id="@+id/btn_gift"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginRight="5dp"
+        android:layout_toLeftOf="@id/btn"
+        android:padding="5dp"
+        android:src="@drawable/ic_live_gift_cyber" />
+
+
+    <ImageView
+        android:id="@+id/btn_function"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_toLeftOf="@id/btn_gift"
+        android:padding="5dp"
+        android:src="@mipmap/icon_live_func" />
+
+    <ImageView
+        android:id="@+id/btn_msg"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_toLeftOf="@id/group_mic"
+        android:padding="5dp"
+        android:src="@drawable/ic_live_kefu_cyber" />
+
+    <!-- 背包按钮已删除：减少干扰 -->
+
+    <LinearLayout
+        android:id="@+id/group_mic"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_toLeftOf="@id/btn_function"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        tools:visibility="visible"
+        >
+
+        <ImageView
+            android:id="@+id/btn_mic"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="5dp"
+            android:src="@drawable/ic_live_mic_on" />
+
+        <ImageView
+            android:visibility="gone"
+            android:id="@+id/btn_face"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="5dp"
+            android:src="@mipmap/icon_live_voice_face" />
+
+    </LinearLayout>
+
+
+    <ImageView
+        android:id="@+id/btn_join"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_toLeftOf="@id/group_mic"
+        android:padding="5dp"
+        android:src="@mipmap/icon_live_voice_join_1" />
+
+    <ImageView
+        android:id="@+id/btn_first_charge"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_toLeftOf="@id/btn_join"
+        android:padding="5dp"
+        android:src="@mipmap/icon_live_first_charge" />
+    <ImageView
+        android:id="@+id/btn_game"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_toLeftOf="@id/btn_first_charge"
+        android:padding="6dp"
+        android:background="@drawable/bg_live_round_btn_glass_selector"
+        android:visibility="gone"
+        android:src="@drawable/ic_live_game_cyber"
+        android:tint="@color/live_gift_neon"
+        android:contentDescription="@string/lucky_turn" />
+    <!-- 背包按钮已删除 -->
+
+    <LinearLayout
+        android:id="@+id/btn_chat"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/bg_btn_live_chat">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:gravity="center_vertical"
+            android:paddingLeft="7dp"
+            android:paddingRight="9dp"
+            android:text="@string/video_say_something"
+            android:textColor="@color/white"
+            android:textSize="13dp" />
+
+        <ImageView
+            android:layout_marginRight="2dp"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center_vertical"
+            android:padding="3dp"
+            android:src="@mipmap/icon_live_chat_face" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/red_point"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:layout_alignTop="@id/btn_function"
+        android:layout_alignRight="@id/btn_function"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/bg_red_point"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:minWidth="14dp"
+        android:paddingLeft="3dp"
+        android:paddingRight="3dp"
+        android:text="1"
+        android:textColor="#fff"
+        android:textSize="10dp"
+        android:translationY="-4dp"
+        android:visibility="invisible" />
+
+
+</RelativeLayout>

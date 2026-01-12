@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_home_root"
+    android:clipChildren="false">
+
+    <com.yunbao.common.custom.MyViewPager
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/bottom_nav_space"
+        app:canScroll="false" />
+
+    <!-- ========== 改版后的底部导航栏（仅UI改动，ID/结构保持兼容） ========== -->
+    <FrameLayout
+        android:id="@+id/bottom"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/bottom_nav_margin"
+        android:layout_marginEnd="@dimen/bottom_nav_margin"
+        android:layout_marginBottom="@dimen/bottom_nav_margin"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:background="@drawable/bg_nav_bar"
+        android:elevation="@dimen/bottom_nav_elevation"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp">
+
+        <!-- TabButtonGroup 保持ID不变 -->
+        <com.yunbao.common.custom.TabButtonGroup
+            android:id="@+id/tab_group"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="horizontal">
+
+            <com.yunbao.common.custom.TabButton
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                app:tab_icon="@drawable/ic_nav_home"
+                app:tab_text="首页"
+                app:tab_icon_bg="@drawable/bg_nav_item_bg_selector"
+                app:tab_text_color_normal="@color/nav_text_normal"
+                app:tab_text_color_checked="@color/nav_text_checked"
+                app:svga_checked="true" />
+
+            <com.yunbao.common.custom.TabButton
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginTop="@dimen/start_button_margin_top"
+                app:tab_icon="@drawable/ic_nav_live"
+                app:tab_text="直播"
+                app:tab_icon_bg="@drawable/bg_nav_fab"
+                app:tab_icon_bg_size="48dp"
+                app:tab_icon_size="22dp"
+                app:tab_center_fab="true"
+                app:tab_text_color_normal="@color/nav_text_normal"
+                app:tab_text_color_checked="@color/nav_text_normal"
+                app:svga_checked="false" />
+
+            <com.yunbao.common.custom.TabButton
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                app:tab_icon="@drawable/ic_nav_msg"
+                app:tab_text="消息"
+                app:tab_icon_bg="@drawable/bg_nav_item_bg_selector"
+                app:tab_text_color_normal="@color/nav_text_normal"
+                app:tab_text_color_checked="@color/nav_text_checked"
+                app:svga_checked="false" />
+
+            <com.yunbao.common.custom.TabButton
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                app:tab_icon="@drawable/ic_nav_profile"
+                app:tab_text="我的"
+                app:tab_icon_bg="@drawable/bg_nav_item_bg_selector"
+                app:tab_text_color_normal="@color/nav_text_normal"
+                app:tab_text_color_checked="@color/nav_text_checked"
+                app:svga_checked="false" />
+        </com.yunbao.common.custom.TabButtonGroup>
+    </FrameLayout>
+    <!-- ========== 改版结束 ========== -->
+
+    <TextView
+        android:id="@+id/btn_full_function"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_above="@id/bottom"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp"
+        android:background="@drawable/bg_btn_common_04"
+        android:gravity="center"
+        android:minWidth="160dp"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp"
+        android:text="@string/enter_full_function_mode"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:visibility="invisible"
+        tools:visibility="visible" />
+
+</RelativeLayout>

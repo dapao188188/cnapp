@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:background="@drawable/bg_live_chat_input_bar_cyber"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="8dp"
+    android:paddingRight="8dp">
+
+    <CheckBox
+        android:id="@+id/danmu"
+        android:layout_width="52dp"
+        android:layout_height="match_parent"
+        android:layout_marginRight="3dp"
+        android:background="@drawable/bg_input_danmu_switch"
+        android:button="@null" />
+
+
+    <EditText
+        android:id="@+id/input"
+        android:layout_width="0dp"
+        android:layout_height="34dp"
+        android:layout_marginLeft="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_live_chat_input_field_cyber"
+        android:gravity="center_vertical"
+        android:hint="@string/live_say_something"
+        android:imeActionLabel="@string/send"
+        android:imeOptions="actionSend"
+        android:maxLength="50"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:singleLine="true"
+        android:textCursorDrawable="@drawable/cursor_cyber"
+        android:textColorHighlight="@color/cyber_dialog_accent"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textColorHint="@color/cyber_dialog_text_muted"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/btn_sign_in_chat"
+        android:layout_width="44dp"
+        android:layout_height="34dp"
+        android:layout_marginLeft="6dp"
+        android:background="@drawable/bg_live_ready_chip_cyber"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="签到"
+        android:textColor="@color/cyber_dialog_accent"
+        android:textSize="12sp" />
+
+
+    <com.yunbao.common.custom.MyRadioButton
+        android:id="@+id/btn_send"
+        android:layout_width="44dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="6dp"
+        android:background="@drawable/bg_live_input_send_btn_cyber"
+        android:button="@null"
+        android:gravity="center" />
+
+</LinearLayout>
+

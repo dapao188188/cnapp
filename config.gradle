@@ -1,0 +1,33 @@
+ext {
+    android = [
+            compileSdkVersion: 33,
+            buildToolsVersion: "30.0.2",
+            minSdkVersion    : 23,
+            targetSdkVersion : 30,
+            versionCode      : 1,
+            versionName      : "1.0.0"
+    ]
+
+    manifestPlaceholders = [
+            // 后端基地址（从 AndroidManifest 的 meta-data: SERVER_HOST 读取）
+            // 当前默认域名为 agent.yjg888.com（DNS 可指向新泰国服务器 47.81.25.131，详见《服务器连接配置.md》）
+            serverHost       : "https://agent.yjg888.com",
+
+            //百度语音识别
+            baiduAppId       : "2615",
+            baiduAppKey      : "wHwKNtW26hU",
+            baiduAppSecretKey: "Bky1I1skRGLTHR",
+
+            //友盟统计
+            umengAppKey      : "5bff00b1e",
+
+            //openinstall，app带参数安装,用于建立上下级邀请关系
+            openinstallAppKey: "li2d8e",
+
+            //Mob登录分享服务
+            MobAppKey        : "3b1c76fc7f054",
+            MobAppSecret     : "e295d4f6dbf1e304e624411009a4f8b8",
+
+    ]
+
+}

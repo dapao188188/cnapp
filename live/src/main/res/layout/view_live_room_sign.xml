@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/btn_sign_live"
+    android:layout_width="70dp"
+    android:layout_height="35dp"
+    android:background="@drawable/bg_live_room_sign_btn"
+    android:gravity="center"
+    android:includeFontPadding="false"
+    android:text="签到"
+    android:textColor="@android:color/white"
+    android:textSize="13sp" />
+
+

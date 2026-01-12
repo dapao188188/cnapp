@@ -1,0 +1,125 @@
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+apply from: '../Mob.gradle'
+android {
+    compileSdkVersion rootProject.ext.android.compileSdkVersion
+    buildToolsVersion rootProject.ext.android.buildToolsVersion
+    signingConfigs {
+        debug {
+            keyAlias 'mixinlive'
+            keyPassword 'mixinlive'
+            storeFile file('../mixin.jks')
+            storePassword 'mixinlive'
+        }
+        release {
+            keyAlias 'mixinlive'
+            keyPassword 'mixinlive'
+            storeFile file('../mixin.jks')
+            storePassword 'mixinlive'
+        }
+    }
+
+    aaptOptions {
+        cruncherEnabled = false
+        useNewCruncher = false
+    }
+    defaultConfig {
+        applicationId "com.jogalive.phonelive"
+        minSdkVersion rootProject.ext.android.minSdkVersion
+        targetSdkVersion rootProject.ext.android.targetSdkVersion
+        versionCode rootProject.ext.android.versionCode
+        versionName rootProject.ext.android.versionName
+        manifestPlaceholders = rootProject.ext.manifestPlaceholders
+        multiDexEnabled true
+        ndk {
+            abiFilters "armeabi-v7a","arm64-v8a"
+        }
+
+    }
+    buildTypes {
+        release {
+            debuggable false
+            minifyEnabled false
+            signingConfig signingConfigs.release
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            debuggable true
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    android.applicationVariants.all { variant ->
+        def appName = "JogaLive"
+        def createTime = new Date().format("yyyy.MM.dd.HH.mm", TimeZone.getTimeZone("GMT+08:00"))
+        def fileName = appName + "_v" + defaultConfig.versionName  + "_" + variant.name + "_" + createTime
+        variant.outputs.each { output ->
+            def curFileName = output.outputFileName.toString()
+            def replacement = curFileName.substring(0,curFileName.indexOf("."))
+            output.outputFileName = curFileName.replace(replacement,fileName)
+        }
+    }
+}
+
+/**
+ * Fix INSTALL_FAILED_TEST_ONLY:
+ * Some IDE/Gradle invocations may inject testOnly=true for debug APKs.
+ * Force-patch the generated manifests under build/intermediates before packaging.
+ */
+def patchTestOnlyManifests = {
+    def dir = file("$buildDir/intermediates")
+    if (!dir.exists()) return
+    fileTree(dir).matching { include "**/debug/AndroidManifest.xml" }.each { File mf ->
+        try {
+            String s = mf.getText("UTF-8")
+            if (s.contains('android:testOnly="true"')) {
+                mf.write(s.replace('android:testOnly="true"', 'android:testOnly="false"'), "UTF-8")
+            }
+        } catch (Throwable ignored) {
+            // best-effort
+        }
+    }
+}
+
+afterEvaluate {
+    // After manifest processing, patch intermediates
+    tasks.matching { it.name.toLowerCase().contains("debug") && it.name.toLowerCase().contains("manifest") }.configureEach { t ->
+        t.doLast {
+            patchTestOnlyManifests()
+        }
+    }
+    // Before packaging, patch again (in case something rewrites it)
+    tasks.matching { it.name == "packageDebug" }.configureEach { t ->
+        t.doFirst {
+            patchTestOnlyManifests()
+        }
+    }
+}
+
+repositories {
+    flatDir {
+        dirs 'libs', '../libs'
+    }
+}
+
+dependencies {
+    api fileTree(include: ['*.jar'], dir: 'libs')
+    //直播
+    api project(':main')
+    //相芯美颜
+    // 移除腾讯 Bugly
+
+    // GPUPixel（common 模块内仅 compileOnly 引用；此处由 app 显式引入以便打包进 APK）
+    implementation files('../common/libs/gpupixel-release.aar')
+}

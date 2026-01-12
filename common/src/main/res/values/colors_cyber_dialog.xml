@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dialog 赛博液态玻璃（通用模块，避免依赖 main 的颜色） -->
+    <color name="cyber_dialog_bg_top">#171C2B</color>
+    <color name="cyber_dialog_bg_bottom">#0F1322</color>
+    <color name="cyber_dialog_stroke">#22FFFFFF</color>
+    <color name="cyber_dialog_stroke_inner">#14000000</color>
+    <color name="cyber_dialog_text_primary">#FFFFFFFF</color>
+    <color name="cyber_dialog_text_secondary">#B3FFFFFF</color>
+    <color name="cyber_dialog_text_muted">#80FFFFFF</color>
+    <color name="cyber_dialog_accent">#00E5FF</color>
+    <color name="cyber_dialog_accent_purple">#A855F7</color>
+    <color name="cyber_dialog_divider">#22FFFFFF</color>
+</resources>
+
+

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="50dp"
+    android:id="@+id/container"
+    android:layout_height="30dp">
+
+    <View
+        android:layout_width="match_parent"
+        android:id="@+id/view_bg"
+        android:background="@drawable/bg_live_gift_send_2"
+        android:layout_height="match_parent"/>
+
+    <View
+        android:layout_width="46dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/bg_select_num"
+        android:layout_height="26dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:textColor="@color/white"
+        android:id="@+id/tv"
+        android:text="1213"
+        android:layout_centerInParent="true"
+        android:textSize="15dp"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>

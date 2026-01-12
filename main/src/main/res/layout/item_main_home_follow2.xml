@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yunbao.common.custom.MyRelativeLayout5 xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@drawable/bg_cyber_list_row"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="12dp"
+    android:layout_height="185dp">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/cover"
+        android:layout_width="120dp"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerCrop"
+        app:riv_corner_radius="8dp" />
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/cover"
+        android:layout_toEndOf="@id/cover"
+        android:layout_marginStart="35dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textSize="18sp"
+        android:fontFamily="@font/home_title_font"
+        tools:text="啊啊啊啊" />
+
+    <TextView
+        android:id="@+id/follow_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/cover"
+        android:layout_toEndOf="@id/cover"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="40dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/cyber_dialog_text_secondary"
+        android:textSize="12sp"
+        android:fontFamily="@font/home_title_font5"
+        tools:text="啊啊啊啊" />
+
+    <TextView
+        android:id="@+id/tv_enter"
+        android:layout_width="63dp"
+        android:layout_height="26dp"
+        android:layout_alignTop="@id/cover"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="70dp"
+        android:layout_toEndOf="@id/cover"
+        android:background="@drawable/bg_cyber_primary_btn"
+        android:gravity="center"
+        android:text="Entrar"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/group_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/cover"
+        android:layout_alignBottom="@id/cover"
+        android:layout_marginStart="35dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center_vertical"
+        >
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+        android:src="@mipmap/attendance_num_icon"
+        android:tint="@color/nav_text_checked" />
+
+        <TextView
+            android:id="@+id/num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+        android:textColor="@color/cyber_dialog_text_primary"
+            android:textSize="12sp"
+            android:fontFamily="@font/home_title_font5"
+            tools:text="1000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/viewers"
+        android:textColor="@color/cyber_dialog_text_secondary"
+            android:textSize="12sp"
+            android:fontFamily="@font/home_title_font5" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/live_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/cover"
+        android:layout_toEndOf="@id/cover"
+        android:layout_marginStart="35dp"
+        android:layout_marginBottom="6dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/cyber_dialog_text_secondary"
+        android:textSize="12sp"
+        android:fontFamily="@font/home_title_font5"
+        android:visibility="gone"
+        tools:text="啊啊啊啊" />
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/avatar"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="20dp"
+        android:ellipsize="end"
+        android:includeFontPadding="false"
+        android:maxLines="2"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="gone"/>
+
+    <ImageView
+        android:id="@+id/type"
+        android:layout_width="64dp"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@id/cover"
+        android:layout_alignTop="@id/cover"
+        android:adjustViewBounds="true"
+        tools:src="@mipmap/icon_main_live_type_0" />
+
+    <ImageView
+        android:id="@+id/img_goods_icon"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginStart="9dp"
+        android:layout_marginTop="9dp"
+        android:layout_marginEnd="9dp"
+        android:layout_marginBottom="9dp"
+        android:src="@mipmap/icon_live_shopping"
+        android:tint="@color/nav_text_checked"
+        android:visibility="gone" />
+
+</com.yunbao.common.custom.MyRelativeLayout5>

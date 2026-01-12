@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 光扫条：中间亮，两侧透明 -->
+    <gradient
+        android:angle="0"
+        android:startColor="#0000E5FF"
+        android:centerColor="#2600E5FF"
+        android:endColor="#0000E5FF"
+        android:type="linear" />
+    <corners android:radius="999dp" />
+</shape>
+
+

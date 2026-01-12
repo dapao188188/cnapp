@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 幸运哈利游戏 -->
+    <string name="harry_game_title">幸运哈利</string>
+    <string name="harry_prize_pool">🎯 奖池累计</string>
+    <string name="harry_countdown">倒计时</string>
+    <string name="harry_win_records">🏆 第%1$s期中奖</string>
+    <string name="harry_select_gift">💰 选择礼物</string>
+    <string name="harry_select_quantity">数量选择：</string>
+    <string name="harry_custom_qty">自定义</string>
+    <string name="harry_input_qty_hint">输入数量</string>
+    <string name="harry_send_gift">🎁 送出礼物</string>
+    <string name="harry_send_gift_detail">🎁 送出礼物 (%1$s x%2$d × %3$d份)\n共消耗 💎 %4$s</string>
+    <string name="harry_my_records">我的参与记录</string>
+    <string name="harry_game_rules">游戏规则说明</string>
+    <string name="harry_progress_remaining">还差 %1$s 即可开奖</string>
+    <string name="harry_no_gift_selected">请先选择礼物</string>
+    <string name="harry_balance_insufficient">余额不足，请充值</string>
+    <string name="harry_send_success">送出成功！</string>
+    <string name="harry_click_to_view">点击查看详情</string>
+</resources>

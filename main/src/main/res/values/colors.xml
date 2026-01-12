@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 底部导航栏改版 - 品牌色 -->
+    <color name="brand_pink">#FF6B9D</color>
+    <color name="brand_purple">#C86DD7</color>
+
+    <!-- 半透明白色背景（毛玻璃模拟） -->
+    <color name="bottom_nav_bg">#F5FFFFFF</color>
+
+    <!-- 首页新风格 -->
+    <color name="home_bg_top">#0B1022</color>
+    <color name="home_bg_bottom">#0A0F1E</color>
+    <color name="home_card_fill">#1AFFFFFF</color>
+    <color name="home_card_stroke">#33FFFFFF</color>
+    <color name="home_text_primary">#FFFFFFFF</color>
+    <color name="home_text_secondary">#B3FFFFFF</color>
+    <color name="home_text_muted">#80FFFFFF</color>
+    <color name="home_accent">#35C6FF</color>
+
+    <!-- 底部导航高级感配色 -->
+    <!-- B：赛博高级风（暗色玻璃 + 克制霓虹） -->
+    <color name="nav_text_normal">#8B93A7</color>
+    <color name="nav_text_checked">#00E5FF</color>
+    <color name="nav_icon_normal">#8B93A7</color>
+    <color name="nav_icon_checked">#00E5FF</color>
+    <color name="nav_bar_top">#171C2B</color>
+    <color name="nav_bar_bottom">#0F1322</color>
+    <color name="nav_bar_stroke">#22FFFFFF</color>
+    <color name="nav_bar_stroke_inner">#14000000</color>
+    <color name="nav_fab_inner">#101827</color>
+    <color name="nav_glow_cyan">#6600E5FF</color>
+    <color name="nav_glow_purple">#448A2BE2</color>
+    <color name="nav_neon_purple">#8A2BE2</color>
+</resources>
+
+

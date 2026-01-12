@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外层：暗色玻璃底座 + 细霓虹描边 -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="270"
+                android:startColor="@color/nav_bar_top"
+                android:endColor="@color/nav_bar_bottom"
+                android:type="linear" />
+            <stroke android:width="1dp" android:color="@color/nav_bar_stroke" />
+            <corners android:radius="@dimen/bottom_nav_corner" />
+        </shape>
+    </item>
+    <!-- 内层：压暗内阴影，增加“高级玻璃深度” -->
+    <item android:insetLeft="1dp" android:insetTop="1dp" android:insetRight="1dp" android:insetBottom="1dp">
+        <shape>
+            <solid android:color="#12000000" />
+            <stroke android:width="1dp" android:color="@color/nav_bar_stroke_inner" />
+            <corners android:radius="@dimen/bottom_nav_corner" />
+        </shape>
+    </item>
+</layer-list>
+
+

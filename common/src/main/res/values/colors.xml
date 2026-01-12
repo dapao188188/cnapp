@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">@color/global</color>
+    <color name="colorPrimaryDark">@color/global</color>
+    <color name="colorAccent">@color/global</color>
+    <color name="black3333">#333333</color>
+
+    <color name="global">#ff5878</color>
+    <color name="background_new">#191A32</color>
+    <color name="background_cell">#37551F</color>
+    <color name="Module_Background_Color">#1F323755</color>
+    <color name="Module_Background_Color1">#233348</color>
+    <color name="Text_Color_Blue">#5C94E7</color>
+    <color name="Text_Color_Yellow">#FBFF00</color>
+    <color name="Text_Color_1">#88A1B9</color>
+    <color name="Text_Color_2">#EC910A</color>
+    <color name="Line_Color">#D8D8D8</color>
+    <color name="background">@color/gray2</color>
+    <color name="transparent">#00000000</color>
+    <color name="textColor">#282828</color>
+    <color name="white">#fff</color>
+    <color name="gray1">#969696</color>
+    <color name="gray2">#f5f5f5</color>
+    <color name="gray3">#c8c8c8</color>
+    <color name="gray4">#B4B4B4</color>
+    <color name="gray5">#dcdcdc</color>
+    <color name="gray6">#ececec</color>
+    <color name="gray7">#FBFBFF</color>
+    <color name="detail_text">#BFD4E4</color>
+    <color name="yellow">#fffa37</color>
+    <color name="yellow2">#f0cd08</color>
+    <color name="yellow3">#FFF34D</color>
+    <color name="yellow4">#ffdd00</color>
+    <color name="textColor2">#646464</color>
+    <color name="red">#ff0000</color>
+    <color name="pk_red">#FF205E</color>
+    <color name="pk_blue">#169AFF</color>
+    <color name="black">#000000</color>
+    <color name="black1">#e6323232</color>
+    <color name="blue1">#1FC8F8</color>
+    <color name="blue2">#4998F7</color>
+    <color name="blue3">#32A0FF</color>
+    <color name="blue4">#33B0F6</color>
+
+    <color name="color_f96a5e">#F96A5E</color>
+    <color name="color_ff35b5">#FF35B5</color>
+    <color name="color_6e6868">#6E6868</color>
+    <color name="color_52f2f8">#52F2F8</color>
+    <color name="color_33b4ff">#33B4FF</color>
+    <color name="color_9ca3f8">#9CA3F8</color>
+    <color name="color_e7f2fd">#E7F2FD</color>
+    <color name="color_fcedf0">#FCEDF0</color>
+    <color name="color_ff0202">#FF0202</color>
+    <color name="color_aca8a8">#ACA8A8</color>
+
+    <color name="EDF2FF">#EDF2FF</color>
+    <color name="E7E9FC"> #E7E9FC</color>
+</resources>

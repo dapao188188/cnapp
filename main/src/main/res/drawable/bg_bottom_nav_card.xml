@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外层渐变边框 -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="135"
+                android:startColor="@color/brand_pink"
+                android:endColor="@color/brand_purple"
+                android:type="linear" />
+            <corners android:radius="@dimen/bottom_nav_corner" />
+        </shape>
+    </item>
+
+    <!-- 内层毛玻璃填充（内缩形成边框效果） -->
+    <item
+        android:left="1dp"
+        android:top="1dp"
+        android:right="1dp"
+        android:bottom="1dp">
+        <shape>
+            <solid android:color="@color/bottom_nav_bg" />
+            <corners android:radius="23dp" />
+        </shape>
+    </item>
+</layer-list>
+
+

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+    <include layout="@layout/view_title_new"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:background="@color/background_new"
+        android:layout_height="match_parent">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="14dp"
+    android:layout_marginRight="14dp"
+    android:layout_marginTop="14dp"
+    tools:ignore="MissingDefaultResource">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/cover"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:riv_corner_radius="7dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:paddingLeft="9dp"
+        android:paddingTop="9dp"
+        android:paddingRight="9dp"
+        android:layout_height="wrap_content"
+        android:text="问题详情"
+        android:textColor="@color/detail_text"
+        android:fontFamily="@font/home_title_font"
+        android:textSize="12sp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:paddingLeft="9dp"
+        android:paddingTop="9dp"
+        android:paddingRight="9dp"
+        android:layout_alignParentRight="true"
+        android:id="@+id/tv"
+        android:layout_height="wrap_content"
+        tools:text="2024-04-24 17:00"
+        android:textColor="@color/detail_text"
+        android:fontFamily="@font/home_title_font"
+        android:textSize="12sp"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_below="@id/tv"
+        android:layout_marginLeft="9dp"
+        tools:text="直播中有其他问题"
+        android:layout_marginRight="9dp"
+        android:textColor="@color/detail_text"
+        android:fontFamily="@font/home_title_font"
+        android:id="@+id/tv_content"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:id="@+id/ll_recover"
+        android:orientation="vertical"
+        android:layout_below="@id/tv_content"
+        android:visibility="gone"
+        tools:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:paddingLeft="9dp"
+            android:paddingTop="9dp"
+            android:paddingRight="9dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="客服回复"
+            android:textColor="@color/gray7"
+            android:fontFamily="@font/home_title_font"
+            android:textSize="12sp"
+            />
+            <TextView
+                android:layout_width="wrap_content"
+                android:paddingLeft="9dp"
+                android:paddingTop="9dp"
+                android:paddingRight="9dp"
+                android:layout_alignParentRight="true"
+                android:id="@+id/tv_time_recover"
+                android:layout_height="wrap_content"
+                tools:text="2024-04-24 17:00"
+                android:textColor="@color/gray7"
+                android:fontFamily="@font/home_title_font"
+                android:textSize="12sp"
+                />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_below="@id/tv"
+            android:layout_marginTop="11dp"
+            android:layout_marginLeft="9dp"
+            tools:text="直播中有其他问题"
+            android:layout_marginRight="9dp"
+            android:textColor="@color/gray7"
+            android:fontFamily="@font/home_title_font"
+            android:id="@+id/tv_recover"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+
+</RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

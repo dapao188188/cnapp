@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Live Gift Panel - dark glass + neon -->
+    <color name="live_gift_neon">#00E5FF</color>
+    <color name="live_gift_neon_dim">#6600E5FF</color>
+    <color name="live_gift_purple">#8A2BE2</color>
+    <color name="live_gift_text_muted">#88FFFFFF</color>
+    <color name="live_gift_panel_bg_top">#CC0E141D</color>
+    <color name="live_gift_panel_bg_bottom">#CC0A0F15</color>
+</resources>
+
+

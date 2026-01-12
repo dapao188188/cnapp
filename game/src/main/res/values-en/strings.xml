@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="game_zjh">Jogo de Três Cartas</string>
+    <string name="game_zp">Roda da Sorte</string>
+    <string name="game_choose_game">Escolher Jogo</string>
+    <string name="game_wait_start">Início em breve, por favor aguarde...</string>
+    <string name="game_charge">Carregar</string>
+    <string name="game_win">Você ganhou!</string>
+    <string name="game_wait_end">Aguarde o fim do jogo</string>
+    <string name="game_wan">Milhão</string>
+    <string name="game_zjh_role_name_1">Peléx2</string>
+    <string name="game_zjh_role_name_2">Neymarx2</string>
+    <string name="game_zjh_role_name_3">Zicox2</string>
+    <string name="game_start_support">Começar Apoio</string>
+    <string name="game_show_result">Revelar Resultado</string>
+    <string name="game_lose_tip">Vitória e derrota são comuns em jogos</string>
+    <string name="game_zjh_tip">Apostas para esta rodada encerradas, aguarde a próxima rodada</string>
+</resources>

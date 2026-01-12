@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="matching_with_a_microphone">连麦匹配中…</string>
+    <string name="cancel">取消</string>
+    <string name="dragon_ball">龙珠</string>
+
+    <!-- 押八门（新皮肤） -->
+    <string name="bamen_stage_prepare">准备战斗</string>
+    <string name="bamen_stage_fight">开始战斗</string>
+    <string name="bamen_stage_fighting">开始战斗</string>
+    <string name="bamen_stage_report">战斗揭晓</string>
+    <string name="bamen_time_all_attack">全体出击</string>
+    <string name="bamen_action_send">派兵</string>
+    <string name="bamen_select_unit_hint">请先选择兵种</string>
+    <string name="bamen_not_betting_time">当前不在下注时间</string>
+    <string name="bamen_reward_title">中奖奖励</string>
+    <string name="bamen_reward_receive">领取</string>
+    <string name="bamen_reward_receive_success">领取成功，已存入背包</string>
+
+    <string name="bamen_unit_infantry">步兵 x5</string>
+    <string name="bamen_unit_scout">侦察兵 x5</string>
+    <string name="bamen_unit_machinegun">机枪兵 x5</string>
+    <string name="bamen_unit_sniper">狙击兵 x5</string>
+    <string name="bamen_unit_armor">装甲兵 x10</string>
+    <string name="bamen_unit_cavalry">骑兵 x15</string>
+    <string name="bamen_unit_special">特战兵 x25</string>
+    <string name="bamen_unit_heavy">重装兵 x38</string>
+
+    <!-- 押八门：揭晓阶段展示用（纯名称，不带倍率） -->
+    <string name="bamen_unit_name_infantry">步兵</string>
+    <string name="bamen_unit_name_scout">侦察兵</string>
+    <string name="bamen_unit_name_machinegun">机枪兵</string>
+    <string name="bamen_unit_name_sniper">狙击兵</string>
+    <string name="bamen_unit_name_armor">装甲兵</string>
+    <string name="bamen_unit_name_cavalry">骑兵</string>
+    <string name="bamen_unit_name_special">特战兵</string>
+    <string name="bamen_unit_name_heavy">重装兵</string>
+    <string name="bamen_report">战报</string>
+    <string name="bamen_records_title">开奖记录(12期)</string>
+
+    <!-- 幸运哈利 -->
+    <string name="harry_stage_3star">3星轻机枪</string>
+    <string name="harry_stage_5star">5星能量机枪</string>
+    <string name="harry_stage_7star">7星核心重炮</string>
+
+    <!-- 游戏结果弹窗：总价值/盈亏 -->
+    <string name="game_total_value">总价值</string>
+    <string name="game_profit_loss">盈亏</string>
+</resources>

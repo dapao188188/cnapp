@@ -1,0 +1,4 @@
+// 移除腾讯相关（短视频模块依赖腾讯UGC/VOD体积巨大），不再参与构建
+include ':app', ':baidu', ':common', ':im', ':live', ':main', ':game', ':mall', ':beauty'
+include ':SDKManager'
+include ':EffectsOnly'

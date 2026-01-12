@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/btn_hide"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#80000000"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/group_beauty"
+                android:layout_gravity="bottom"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp">
+                <ScrollView
+                    android:id="@+id/sv_basic_beauty"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_alignParentBottom="true"
+                    android:layout_gravity="bottom"
+                    android:alpha="0.7"
+                    android:scrollbars="none"
+                    android:visibility="visible">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:paddingVertical="16dp">
+
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/smooth"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/skin_smoothing" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/whiten_skin"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/whitening" />
+
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/rosy"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/rosy" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/sharpen"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/sharpen" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/wrinkles_removing"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/remove_nasolabial" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/darkCircles_removing"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/remove_dark_circle" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/face_lifting"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/slim_face" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/big_eye"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/big_eyes" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/bright_eye"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/brighten_eyes" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/long_chin"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="-100"
+                            app:title="@string/shrink_chin" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/small_mouth"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="-100"
+                            app:title="@string/small_mouth" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/white_teeth"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/white_teeth" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/nose_narrowing"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/slim_nose" />
+
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/nose_lengthening"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="-100"
+                            app:title="@string/long_nose" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/face_shortening"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/small_face" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/mandible_slimming"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/slim_mandible" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/cheekbone_slimming"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="0"
+                            app:title="@string/shrink_cheekbone" />
+
+                        <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                            android:id="@+id/forehead_shortening"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="4dp"
+                            app:currentStr="50"
+                            app:maxStr="100"
+                            app:minStr="-100"
+                            app:title="@string/shrink_forehead" />
+
+
+                    </LinearLayout>
+
+                </ScrollView>
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:id="@+id/ll_lvjing"
+                android:alpha="0.8"
+                android:layout_alignParentBottom="true"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:visibility="gone"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/open_camera" />
+
+                    <Switch
+                        android:id="@+id/start_camera"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:textColor="@color/white"
+                    android:textSize="15dp"
+                    android:text="@string/current_filter"/>
+
+                <im.zego.effectsexample.effectsonly.widgets.CustomMinSeekBar2
+                    android:id="@+id/cmsFilterEffectStrength"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    app:currentStr="0"
+                    app:maxStr="100"
+                    app:minStr="0"
+                    app:title="@string/filter_intensity"
+                    app:switchVisibility="false"
+                    />
+
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_height="match_parent"
+                    android:layout_width="match_parent"
+                    android:id="@+id/rv_filter"
+                    />
+
+
+            </LinearLayout>
+
+
+
+        </FrameLayout>
+
+        <RadioGroup
+            android:id="@+id/bottom"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="#80333333"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/btn_beauty"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:button="@null"
+                android:checked="true"
+                android:gravity="center"
+                android:text="@string/beauty_mh_002"
+                android:textColor="@color/fg_btn_beauty_simple"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="@color/gray1" />
+
+            <RadioButton
+                android:id="@+id/btn_filter"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/beauty_mh_013"
+                android:textColor="@color/fg_btn_beauty_simple"
+                android:textSize="14sp" />
+
+        </RadioGroup>
+
+    </LinearLayout>
+
+
+</LinearLayout>

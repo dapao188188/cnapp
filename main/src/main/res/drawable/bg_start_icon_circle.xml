@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外光晕 -->
+    <item>
+        <shape>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="34dp"
+                android:centerX="0.5"
+                android:centerY="0.45"
+                android:startColor="@color/nav_glow_cyan"
+                android:endColor="@android:color/transparent" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+
+    <!-- 内核：深色玻璃 -->
+    <item android:insetLeft="6dp" android:insetTop="6dp" android:insetRight="6dp" android:insetBottom="6dp">
+        <shape>
+            <solid android:color="@color/nav_fab_inner" />
+            <stroke android:width="1dp" android:color="@color/nav_bar_stroke" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+
+    <!-- 轻微高光 -->
+    <item android:insetLeft="8dp" android:insetTop="8dp" android:insetRight="8dp" android:insetBottom="8dp">
+        <shape>
+            <gradient
+                android:angle="270"
+                android:startColor="#1FFFFFFF"
+                android:endColor="#00000000"
+                android:type="linear" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+</layer-list>
+
+

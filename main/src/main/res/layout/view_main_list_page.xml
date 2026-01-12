@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/transparent">
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="34dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/btn_day"
+            android:layout_width="60dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_rank_period_chip"
+            android:button="@null"
+            android:checked="true"
+            android:gravity="center"
+            android:text="@string/main_list_day"
+            android:textColor="@color/fg_rank_period_chip"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+        <RadioButton
+            android:id="@+id/btn_week"
+            android:layout_width="60dp"
+            android:layout_height="26dp"
+            android:layout_marginLeft="20dp"
+            android:background="@drawable/bg_rank_period_chip"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/main_list_week"
+            android:textColor="@color/fg_rank_period_chip"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+        <RadioButton
+            android:id="@+id/btn_month"
+            android:layout_width="60dp"
+            android:layout_height="26dp"
+            android:layout_marginLeft="20dp"
+            android:background="@drawable/bg_rank_period_chip"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/main_list_month"
+            android:textColor="@color/fg_rank_period_chip"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+        <RadioButton
+            android:id="@+id/btn_total"
+            android:layout_width="60dp"
+            android:layout_height="26dp"
+            android:layout_marginLeft="20dp"
+            android:background="@drawable/bg_rank_period_chip"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/main_list_all"
+            android:textColor="@color/fg_rank_period_chip"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+    </RadioGroup>
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@+id/refreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:srlEnableAutoLoadMore="false"
+        app:srlEnableLoadMoreWhenContentNotFull="true"
+        app:srlEnableOverScrollBounce="false"
+        app:srlEnableOverScrollDrag="false">
+
+        <com.scwang.smart.refresh.header.ClassicsHeader
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:srlAccentColor="@color/white"
+            app:srlFinishDuration="0"
+            app:srlTextFailed="@string/refresh_header_failed"
+            app:srlTextFinish="@string/refresh_header_finish"
+            app:srlTextLoading="@string/refresh_header_loading"
+            app:srlTextPulling="@string/refresh_header_pulling"
+            app:srlTextRefreshing="@string/refresh_header_refreshing"
+            app:srlTextRelease="@string/refresh_header_release"
+            app:srlTextUpdate="@string/refresh_header_update" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- Top3：赛博领奖台（纯原生） -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/top3_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+                android:background="@drawable/bg_rank_stage_back"
+                android:paddingTop="26dp"
+                android:paddingBottom="12dp"
+                >
+
+                <!-- Podium blocks -->
+                <FrameLayout
+                    android:id="@+id/podium_2"
+                    android:layout_width="0dp"
+                    android:layout_height="92dp"
+                    android:background="@drawable/bg_rank_podium_block_2"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/podium_1"
+                    app:layout_constraintHorizontal_chainStyle="spread"
+                    app:layout_constraintHorizontal_weight="1"
+                    android:layout_marginEnd="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="2"
+                        android:textColor="#66FFFFFF"
+                        android:textSize="44sp"
+                        android:textStyle="bold"
+                        android:includeFontPadding="false"/>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/podium_1"
+                    android:layout_width="0dp"
+                    android:layout_height="116dp"
+                    android:background="@drawable/bg_rank_podium_block_1"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/podium_2"
+                    app:layout_constraintEnd_toStartOf="@+id/podium_3"
+                    app:layout_constraintHorizontal_weight="1.1" >
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="1"
+                        android:textColor="#88FFFFFF"
+                        android:textSize="52sp"
+                        android:textStyle="bold"
+                        android:includeFontPadding="false"/>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/podium_3"
+                    android:layout_width="0dp"
+                    android:layout_height="80dp"
+                    android:background="@drawable/bg_rank_podium_block_3"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/podium_1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_weight="1"
+                    android:layout_marginStart="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="3"
+                        android:textColor="#55FFFFFF"
+                        android:textSize="40sp"
+                        android:textStyle="bold"
+                        android:includeFontPadding="false"/>
+                </FrameLayout>
+
+                <!-- NO.1 背后光晕（在卡片之下，不拦截点击） -->
+                <View
+                    android:id="@+id/top1_glow"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@drawable/bg_rank_top1_glow"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:visibility="gone"
+                    app:layout_constraintStart_toStartOf="@id/podium_1"
+                    app:layout_constraintEnd_toEndOf="@id/podium_1"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="@id/podium_1" />
+
+                <!-- Winners "standing on" podium -->
+                <FrameLayout
+                    android:id="@+id/item_2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    app:layout_constraintBottom_toTopOf="@+id/podium_2"
+                    app:layout_constraintStart_toStartOf="@+id/podium_2"
+                    app:layout_constraintEnd_toEndOf="@+id/podium_2"
+                    android:layout_marginBottom="8dp">
+
+                    <RelativeLayout
+                        android:id="@+id/data_group_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="10dp"
+                        android:paddingBottom="10dp">
+
+                        <TextView
+                            android:id="@+id/badge_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="20dp"
+                            android:layout_alignParentLeft="true"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/bg_rank_badge_2"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp"
+                            android:text="NO.2"
+                            android:textColor="@color/home_text_primary"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:includeFontPadding="false"
+                            android:visibility="gone"/>
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/avatar_2"
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_centerHorizontal="true"
+                            android:scaleType="centerCrop"
+                            app:riv_oval="true"
+                            tools:src="@mipmap/ic_avatar_test" />
+
+                        <TextView
+                            android:id="@+id/name_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/avatar_2"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
+                            android:singleLine="true"
+                            android:textColor="@color/home_text_primary"
+                            android:textSize="13sp"
+                            tools:text="第二名" />
+
+                        <TextView
+                            android:id="@+id/votes_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/name_2"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/home_text_muted"
+                            android:textSize="12sp"
+                            tools:text="999999" />
+
+                        <com.yunbao.common.custom.MyRadioButton
+                            android:id="@+id/btn_follow_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="24dp"
+                            android:layout_below="@id/votes_2"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/bg_rank_follow_btn"
+                            android:button="@null"
+                            android:gravity="center"
+                            android:minWidth="54dp"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp"
+                            android:textColor="@color/fg_rank_follow_btn"
+                            android:textSize="11sp"
+                            tools:text="关注" />
+
+                        <TextView
+                            android:id="@+id/empty_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:text="虚位以待"
+                            android:textColor="@color/home_text_muted"
+                            android:textSize="12sp"
+                            android:visibility="gone"/>
+                    </RelativeLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/item_1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    app:layout_constraintBottom_toTopOf="@+id/podium_1"
+                    app:layout_constraintStart_toStartOf="@+id/podium_1"
+                    app:layout_constraintEnd_toEndOf="@+id/podium_1"
+                    android:layout_marginBottom="10dp">
+
+                    <RelativeLayout
+                        android:id="@+id/data_group_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="10dp"
+                        android:paddingBottom="10dp">
+
+                        <TextView
+                            android:id="@+id/badge_1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="20dp"
+                            android:layout_alignParentLeft="true"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/bg_rank_badge_1"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp"
+                            android:text="NO.1"
+                            android:textColor="@color/home_text_primary"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:includeFontPadding="false"
+                            android:visibility="gone"/>
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/avatar_1"
+                            android:layout_width="66dp"
+                            android:layout_height="66dp"
+                            android:layout_centerHorizontal="true"
+                            android:scaleType="centerCrop"
+                            app:riv_oval="true"
+                            tools:src="@mipmap/ic_avatar_test" />
+
+                        <TextView
+                            android:id="@+id/name_1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/avatar_1"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
+                            android:singleLine="true"
+                            android:textColor="@color/home_text_primary"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            tools:text="第一名" />
+
+                        <TextView
+                            android:id="@+id/votes_1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/name_1"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/nav_text_checked"
+                            android:textSize="12sp"
+                            tools:text="999999" />
+
+                        <com.yunbao.common.custom.MyRadioButton
+                            android:id="@+id/btn_follow_1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="24dp"
+                            android:layout_below="@id/votes_1"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/bg_rank_follow_btn"
+                            android:button="@null"
+                            android:gravity="center"
+                            android:minWidth="54dp"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp"
+                            android:textColor="@color/fg_rank_follow_btn"
+                            android:textSize="11sp"
+                            tools:text="关注" />
+
+                        <TextView
+                            android:id="@+id/empty_1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:text="虚位以待"
+                            android:textColor="@color/home_text_muted"
+                            android:textSize="12sp"
+                            android:visibility="gone"/>
+                    </RelativeLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/item_3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    app:layout_constraintBottom_toTopOf="@+id/podium_3"
+                    app:layout_constraintStart_toStartOf="@+id/podium_3"
+                    app:layout_constraintEnd_toEndOf="@+id/podium_3"
+                    android:layout_marginBottom="8dp">
+
+                    <RelativeLayout
+                        android:id="@+id/data_group_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="10dp"
+                        android:paddingBottom="10dp">
+
+                        <TextView
+                            android:id="@+id/badge_3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="20dp"
+                            android:layout_alignParentLeft="true"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/bg_rank_badge_3"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp"
+                            android:text="NO.3"
+                            android:textColor="@color/home_text_primary"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:includeFontPadding="false"
+                            android:visibility="gone"/>
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/avatar_3"
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_centerHorizontal="true"
+                            android:scaleType="centerCrop"
+                            app:riv_oval="true"
+                            tools:src="@mipmap/ic_avatar_test" />
+
+                        <TextView
+                            android:id="@+id/name_3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/avatar_3"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
+                            android:singleLine="true"
+                            android:textColor="@color/home_text_primary"
+                            android:textSize="13sp"
+                            tools:text="第三名" />
+
+                        <TextView
+                            android:id="@+id/votes_3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/name_3"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/home_text_muted"
+                            android:textSize="12sp"
+                            tools:text="999999" />
+
+                        <com.yunbao.common.custom.MyRadioButton
+                            android:id="@+id/btn_follow_3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="24dp"
+                            android:layout_below="@id/votes_3"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/bg_rank_follow_btn"
+                            android:button="@null"
+                            android:gravity="center"
+                            android:minWidth="54dp"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp"
+                            android:textColor="@color/fg_rank_follow_btn"
+                            android:textSize="11sp"
+                            tools:text="关注" />
+
+                        <TextView
+                            android:id="@+id/empty_3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:text="虚位以待"
+                            android:textColor="@color/home_text_muted"
+                            android:textSize="12sp"
+                            android:visibility="gone"/>
+                    </RelativeLayout>
+                </FrameLayout>
+
+                <!-- 光扫 shimmer（只在有 NO.1 数据时启动动画） -->
+                <View
+                    android:id="@+id/stage_sweep"
+                    android:layout_width="160dp"
+                    android:layout_height="260dp"
+                    android:background="@drawable/bg_rank_stage_sweep"
+                    android:alpha="0.45"
+                    android:rotation="-18"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:visibility="gone"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="@id/podium_1"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+                <!-- 舞台暗角层（最上层氛围，不拦截点击） -->
+                <View
+                    android:id="@+id/stage_vignette"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@drawable/bg_rank_stage_vignette"
+                    android:clickable="false"
+                    android:focusable="false"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_rank_glass_panel"
+                >
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:overScrollMode="never"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/no_data_tip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="@string/main_list_no_data"
+                    android:textColor="@color/home_text_muted"
+                    android:textSize="14sp"
+                    android:visibility="invisible" />
+            </FrameLayout>
+
+        </LinearLayout>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+
+</LinearLayout>

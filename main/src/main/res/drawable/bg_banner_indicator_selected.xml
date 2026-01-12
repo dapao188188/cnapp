@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外发光（同尺寸内缩实现“光晕感”） -->
+    <item>
+        <shape>
+            <solid android:color="@color/nav_glow_cyan" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+    <!-- 内芯：赛博青 + 紫渐变 -->
+    <item android:insetLeft="1dp" android:insetTop="1dp" android:insetRight="1dp" android:insetBottom="1dp">
+        <shape>
+            <gradient
+                android:angle="0"
+                android:startColor="@color/nav_text_checked"
+                android:endColor="@color/nav_neon_purple"
+                android:type="linear" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+</layer-list>
+
+

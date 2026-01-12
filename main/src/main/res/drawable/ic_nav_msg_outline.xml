@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/nav_icon_normal"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M6,6 H18 C19.1,6 20,6.9 20,8 V15 C20,16.1 19.1,17 18,17 H10 L6,20 V17 H6 C4.9,17 4,16.1 4,15 V8 C4,6.9 4.9,6 6,6 Z" />
+    <path
+        android:fillColor="@color/nav_icon_normal"
+        android:pathData="M8,11.5 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" />
+    <path
+        android:fillColor="@color/nav_icon_normal"
+        android:pathData="M11.8,11.5 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" />
+    <path
+        android:fillColor="@color/nav_icon_normal"
+        android:pathData="M15.6,11.5 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" />
+</vector>
+
+

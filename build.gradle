@@ -1,0 +1,80 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+apply from: "config.gradle"
+apply from: "dependencies.gradle"
+
+/**
+ * 注意：不要在仓库里硬编码任何仓库账号/密钥。
+ * 如需访问需要鉴权的 Maven 仓库，请在本机通过以下方式提供：
+ * - 环境变量：CARDINAL_USERNAME / CARDINAL_PASSWORD
+ * - 或 ~/.gradle/gradle.properties：CARDINAL_USERNAME=...  CARDINAL_PASSWORD=...
+ */
+def cardinalUsername = (findProperty("CARDINAL_USERNAME") ?: System.getenv("CARDINAL_USERNAME"))?.toString()
+def cardinalPassword = (findProperty("CARDINAL_PASSWORD") ?: System.getenv("CARDINAL_PASSWORD"))?.toString()
+
+buildscript {
+    repositories {
+        maven {
+            url "https://maven.aliyun.com/repository/public"
+        }
+        maven {
+            url "https://maven.aliyun.com/repository/google"
+        }
+        maven {
+            url "https://mvn.mob.com/android"
+        }
+        maven {
+            url 'https://repo1.maven.org/maven2/'
+        }
+        maven {
+            url "https://www.jitpack.io"
+        }
+        maven {
+            url "https://cardinalcommerceprod.jfrog.io/artifactory/android"
+            if (cardinalUsername && cardinalPassword) {
+                credentials {
+                    username cardinalUsername
+                    password cardinalPassword
+                }
+            }
+        }
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.4.2'
+        classpath "com.mob.sdk:MobSDK:2018.0319.1724"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.8.22"
+    }
+}
+
+allprojects {
+    repositories {
+        maven {
+            url "https://maven.aliyun.com/repository/public"
+        }
+        maven {
+            url "https://maven.aliyun.com/repository/google"
+        }
+        maven {
+            url "https://mvn.mob.com/android"
+        }
+        maven {
+            url 'https://repo1.maven.org/maven2/'
+        }
+        maven {
+            url "https://www.jitpack.io"
+        }
+        maven {
+            url "https://cardinalcommerceprod.jfrog.io/artifactory/android"
+            if (cardinalUsername && cardinalPassword) {
+                credentials {
+                    username cardinalUsername
+                    password cardinalPassword
+                }
+            }
+        }
+        maven { url 'https://storage.zego.im/maven' }
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

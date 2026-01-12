@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tv_package"
+    android:layout_width="match_parent"
+    android:layout_height="54dp"
+    android:background="@drawable/bg_exchange_package_item"
+    android:gravity="center"
+    android:includeFontPadding="false"
+    android:paddingStart="6dp"
+    android:paddingEnd="6dp"
+    android:textColor="@color/white"
+    android:textSize="12sp"
+    android:textStyle="bold" />
+
+

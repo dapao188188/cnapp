@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:paddingBottom="2dp">
+
+    <LinearLayout
+        android:visibility="gone"
+        android:id="@+id/group_more"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp">
+
+
+        <FrameLayout
+            android:id="@+id/btn_concat"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="13dp"
+                android:src="@mipmap/icon_msg_concat" />
+
+
+            <TextView
+                android:id="@+id/red_point_concat"
+                android:layout_width="wrap_content"
+                android:layout_height="14dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_red_point"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:minWidth="14dp"
+                android:paddingLeft="3dp"
+                android:paddingRight="3dp"
+                android:textColor="@color/white"
+                android:textSize="10dp"
+                android:translationX="25dp"
+                android:visibility="invisible" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginBottom="13dp"
+                android:text="@string/a_085"
+                android:textColor="@color/textColor"
+                android:textSize="13sp" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/btn_zan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="13dp"
+                android:src="@mipmap/icon_msg_zan" />
+
+
+            <TextView
+                android:id="@+id/red_point_like"
+                android:layout_width="wrap_content"
+                android:layout_height="14dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_red_point"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:minWidth="14dp"
+                android:paddingLeft="3dp"
+                android:paddingRight="3dp"
+                android:textColor="@color/white"
+                android:textSize="10dp"
+                android:translationX="25dp"
+                android:visibility="invisible" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginBottom="13dp"
+                android:text="@string/a_086"
+                android:textColor="@color/textColor"
+                android:textSize="13sp" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/btn_at"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="13dp"
+                android:src="@mipmap/icon_msg_at" />
+
+
+            <TextView
+                android:id="@+id/red_point_at"
+                android:layout_width="wrap_content"
+                android:layout_height="14dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_red_point"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:minWidth="14dp"
+                android:paddingLeft="3dp"
+                android:paddingRight="3dp"
+                android:textColor="@color/white"
+                android:textSize="10dp"
+                android:translationX="25dp"
+                android:visibility="invisible" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginBottom="13dp"
+                android:text="@string/a_087"
+                android:textColor="@color/textColor"
+                android:textSize="13sp" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/btn_comment"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="13dp"
+                android:src="@mipmap/icon_msg_comment" />
+
+
+            <TextView
+                android:id="@+id/red_point_comment"
+                android:layout_width="wrap_content"
+                android:layout_height="14dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_red_point"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:minWidth="14dp"
+                android:paddingLeft="3dp"
+                android:paddingRight="3dp"
+                android:textColor="@color/white"
+                android:textSize="10dp"
+                android:translationX="25dp"
+                android:visibility="invisible" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginBottom="13dp"
+                android:text="@string/a_088"
+                android:textColor="@color/textColor"
+                android:textSize="13sp" />
+
+        </FrameLayout>
+
+
+    </LinearLayout>
+
+    <!--    <View style="@style/line2" />-->
+    <RelativeLayout
+        android:id="@+id/btn_kefu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="86dp"
+        android:background="@drawable/bg_im_msg_card"
+        android:paddingLeft="14dp"
+        android:paddingRight="14dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/avatar1"
+            android:layout_width="52dp"
+            android:src="@drawable/ic_customer_service_modern"
+            android:layout_height="52dp"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="0dp"
+            android:layout_marginRight="12dp"
+            android:scaleType="centerInside"
+            android:padding="10dp"
+            app:tint="@color/cyber_dialog_accent"
+            app:riv_border_width="1dp"
+            app:riv_border_color="@color/cyber_dialog_accent"
+            app:riv_oval="true" />
+
+        <TextView
+            android:id="@+id/name1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:layout_toRightOf="@id/avatar1"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:text="@string/mall_248"
+            android:textColor="@color/cyber_dialog_text_primary"
+            android:fontFamily="@font/home_title_font"
+            android:includeFontPadding="false"
+            android:textSize="16sp" />
+
+
+        <TextView
+            android:id="@+id/msg1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/name1"
+            android:layout_marginRight="10dp"
+            android:layout_toRightOf="@id/avatar1"
+            android:text="@string/online_time"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/cyber_dialog_text_secondary"
+            android:fontFamily="@font/home_title_font"
+            android:includeFontPadding="false"
+            android:textSize="14sp" />
+
+
+        <TextView
+            android:id="@+id/time1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/name1"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="2dp"
+            android:layout_marginRight="0dp"
+            android:textColor="@color/cyber_dialog_text_muted"
+            android:includeFontPadding="false"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/red_point1"
+            android:layout_width="wrap_content"
+            android:layout_height="14dp"
+            android:layout_below="@id/time1"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/bg_red_point"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:minWidth="14dp"
+            android:paddingLeft="3dp"
+            android:paddingRight="3dp"
+            android:textColor="@color/white"
+            android:textSize="10dp"
+            android:visibility="invisible" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/btn_system_msg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="86dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_im_msg_card"
+        android:paddingLeft="14dp"
+        android:paddingRight="14dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/avatar"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="0dp"
+            android:layout_marginRight="12dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_system_message"
+            app:riv_border_width="1dp"
+            app:riv_border_color="@color/cyber_dialog_stroke"
+            app:riv_oval="true" />
+
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:layout_toRightOf="@id/avatar"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:text="@string/im_system_msg"
+            android:fontFamily="@font/home_title_font"
+            android:textColor="@color/cyber_dialog_text_primary"
+            android:includeFontPadding="false"
+            android:textSize="16sp" />
+
+
+        <TextView
+            android:id="@+id/msg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/name"
+            android:layout_marginRight="10dp"
+            android:layout_toRightOf="@id/avatar"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/cyber_dialog_text_secondary"
+            android:fontFamily="@font/home_title_font"
+            android:includeFontPadding="false"
+            android:textSize="14sp" />
+
+
+        <TextView
+            android:id="@+id/time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/name"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="2dp"
+            android:layout_marginRight="0dp"
+            android:textColor="@color/cyber_dialog_text_muted"
+            android:fontFamily="@font/home_title_font"
+            android:includeFontPadding="false"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/red_point"
+            android:layout_width="wrap_content"
+            android:layout_height="14dp"
+            android:layout_below="@id/time"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/bg_red_point"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:minWidth="14dp"
+            android:paddingLeft="3dp"
+            android:paddingRight="3dp"
+            android:textColor="@color/white"
+            android:textSize="10dp"
+            android:visibility="invisible" />
+
+    </RelativeLayout>
+
+
+</LinearLayout>

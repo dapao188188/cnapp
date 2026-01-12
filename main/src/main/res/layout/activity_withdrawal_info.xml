@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 动态霓虹呼吸背景 -->
+    <com.yunbao.main.custom.CyberGlowBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:id="@+id/fl_top"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 标题栏 -->
+            <include
+                android:id="@+id/title_bar"
+                layout="@layout/view_title_cyber_common"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- 账户余额 -->
+            <TextView
+                android:id="@+id/tv_account_balance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/title_bar"
+                android:layout_marginTop="24dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:maxLines="3"
+                android:ellipsize="end"
+                android:textColor="@color/cyber_dialog_text_primary"
+                android:fontFamily="@font/home_title_font"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="@string/account_balance"/>
+
+            <!-- 投注提示 -->
+            <TextView
+                android:id="@+id/tv_tip"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="@id/tv_account_balance"
+                app:layout_constraintTop_toBottomOf="@id/tv_account_balance"
+                app:layout_constraintEnd_toEndOf="@id/tv_account_balance"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/cyber_dialog_text_secondary"
+                android:fontFamily="@font/home_title_font"
+                android:textSize="14sp"
+                tools:text="@string/withdrawal_password_tip9"/>
+
+            <!-- 银行卡选择（液态玻璃卡片） -->
+            <FrameLayout
+                android:id="@+id/ll_bank_account"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                app:layout_constraintStart_toStartOf="@id/tv_account_balance"
+                app:layout_constraintTop_toBottomOf="@id/tv_tip"
+                app:layout_constraintEnd_toEndOf="@id/tv_account_balance"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_cyber_list_row"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:id="@+id/tv_bank_account"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="40dp"
+                    android:textColor="@color/cyber_dialog_text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:text="@string/withdrawal_password_tip10"/>
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical|end"
+                    android:layout_marginEnd="16dp"
+                    android:src="@mipmap/icon_arrow_right"
+                    app:tint="@color/cyber_dialog_accent" />
+
+            </FrameLayout>
+
+            <!-- 提现金额提示 -->
+            <TextView
+                android:id="@+id/tv_money_tip"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="@id/tv_account_balance"
+                app:layout_constraintTop_toBottomOf="@id/ll_bank_account"
+                app:layout_constraintEnd_toEndOf="@id/tv_account_balance"
+                android:layout_marginTop="20dp"
+                android:textColor="@color/cyber_dialog_text_secondary"
+                android:fontFamily="@font/home_title_font"
+                android:textSize="14sp"
+                tools:text="@string/withdrawal_password_tip13"/>
+
+            <!-- 提现金额输入（液态玻璃输入框） -->
+            <EditText
+                android:id="@+id/et_withdrawal_value"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                app:layout_constraintStart_toStartOf="@id/tv_account_balance"
+                app:layout_constraintTop_toBottomOf="@id/tv_money_tip"
+                app:layout_constraintEnd_toEndOf="@id/tv_account_balance"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/cyber_dialog_text_primary"
+                android:hint="@string/withdrawal_password_tip11"
+                android:inputType="number"
+                android:textColorHint="@color/cyber_dialog_text_muted"
+                android:background="@drawable/bg_cyber_list_row"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"/>
+
+            <!-- 密码提示 -->
+            <TextView
+                android:id="@+id/tv_tip2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="@id/tv_account_balance"
+                app:layout_constraintTop_toBottomOf="@id/et_withdrawal_value"
+                app:layout_constraintEnd_toEndOf="@id/tv_account_balance"
+                android:layout_marginTop="20dp"
+                android:text="@string/withdrawal_password_tip12"
+                android:textColor="@color/cyber_dialog_text_secondary"
+                android:fontFamily="@font/home_title_font"
+                android:textSize="14sp" />
+
+            <!-- 密码输入框（赛博风格） -->
+            <com.yunbao.common.custom.SplitEditText
+                android:id="@+id/et_password"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                app:layout_constraintStart_toStartOf="@id/tv_account_balance"
+                app:layout_constraintTop_toBottomOf="@id/tv_tip2"
+                app:layout_constraintEnd_toEndOf="@id/tv_account_balance"
+                android:layout_marginTop="12dp"
+                android:inputType="numberPassword"
+                android:textColor="@color/cyber_dialog_text_primary"
+                app:borderColor="@color/cyber_dialog_stroke"
+                app:divisionLineColor="@color/cyber_dialog_accent"
+                app:contentNumber="6"
+                app:contentShowMode="password"
+                app:corner_size="12dp"
+                app:inputBoxSquare="true"
+                app:inputBoxStyle="connectBox"
+                app:cursorColor="@color/cyber_dialog_accent"
+                android:background="@drawable/bg_cyber_list_row"/>
+
+            <!-- 确认按钮（霓虹渐变按钮） -->
+            <TextView
+                android:id="@+id/tv_confirm"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                app:layout_constraintStart_toStartOf="@id/tv_account_balance"
+                app:layout_constraintTop_toBottomOf="@id/et_password"
+                app:layout_constraintEnd_toEndOf="@id/tv_account_balance"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="24dp"
+                android:background="@drawable/bg_cyber_primary_btn"
+                android:gravity="center"
+                android:text="@string/confirm2"
+                android:textColor="@color/white"
+                android:fontFamily="@font/home_title_font"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</FrameLayout>

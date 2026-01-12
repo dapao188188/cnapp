@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:background="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_global_turntable_dialog">
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="全站奖池抽奖"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:shadowColor="#AA00D4FF"
+            android:shadowRadius="10"
+            android:shadowDx="0"
+            android:shadowDy="0"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_global_turntable_pill">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginEnd="6dp"
+                android:src="@drawable/icon_timer" />
+
+            <TextView
+                android:id="@+id/tv_countdown"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="倒计时：--"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FF8BE9FF"
+                android:shadowColor="#AA00D4FF"
+                android:shadowRadius="12"
+                android:shadowDx="0"
+                android:shadowDy="0"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_pot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="本局奖池：-- 钻石"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:shadowColor="#AA7C3AED"
+            android:shadowRadius="10"
+            android:shadowDx="0"
+            android:shadowDy="0"/>
+
+        <TextView
+            android:id="@+id/tv_my_bet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="我的参与：--"
+            android:textSize="13sp"
+            android:textColor="#CCFFFFFF"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_bet_1000"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_global_turntable_bet_btn"
+                android:text="1000"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:shadowColor="#AA00D4FF"
+                android:shadowRadius="8"
+                android:shadowDx="0"
+                android:shadowDy="0"/>
+
+            <Button
+                android:id="@+id/btn_bet_2000"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_global_turntable_bet_btn"
+                android:text="2000"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:shadowColor="#AA00D4FF"
+                android:shadowRadius="8"
+                android:shadowDx="0"
+                android:shadowDy="0"/>
+
+            <Button
+                android:id="@+id/btn_bet_3000"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_global_turntable_bet_btn"
+                android:text="3000"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:shadowColor="#AA00D4FF"
+                android:shadowRadius="8"
+                android:shadowDx="0"
+                android:shadowDy="0"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_bet_5000"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_global_turntable_bet_btn"
+                android:text="5000"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:shadowColor="#AA00D4FF"
+                android:shadowRadius="8"
+                android:shadowDx="0"
+                android:shadowDy="0"/>
+
+            <Button
+                android:id="@+id/btn_bet_10000"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_global_turntable_bet_btn"
+                android:text="10000"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:shadowColor="#AA00D4FF"
+                android:shadowRadius="8"
+                android:shadowDx="0"
+                android:shadowDy="0"/>
+
+            <Button
+                android:id="@+id/btn_bet_15000"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_global_turntable_bet_btn"
+                android:text="15000"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:shadowColor="#AA00D4FF"
+                android:shadowRadius="8"
+                android:shadowDx="0"
+                android:shadowDy="0"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_last_winners"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="上局入选：--"
+            android:textSize="13sp"
+            android:textColor="#CCFFFFFF"
+            android:maxLines="6"/>
+
+        <TextView
+            android:id="@+id/tv_last_winners_marquee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:singleLine="true"
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:text=" "
+            android:textSize="12sp"
+            android:textColor="#FF8BE9FF"
+            android:shadowColor="#AA00D4FF"
+            android:shadowRadius="8"
+            android:shadowDx="0"
+            android:shadowDy="0"/>
+
+        <TextView
+            android:id="@+id/tv_rules"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="规则：60秒一局；参与档位1000/2000/3000/5000/10000/15000；参与越多入选概率越高（按参与总额权重随机）；入选人数按参与人数动态决定，最多20人；奖池均分，余数滚入下一局。"
+            android:textSize="12sp"
+            android:textColor="#99FFFFFF"
+            android:shadowColor="#6600D4FF"
+            android:shadowRadius="6"
+            android:shadowDx="0"
+            android:shadowDy="0"/>
+
+        <TextView
+            android:id="@+id/btn_close"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="关闭"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:background="@drawable/bg_btn_confirm"/>
+
+    </LinearLayout>
+
+</LinearLayout>
+
+

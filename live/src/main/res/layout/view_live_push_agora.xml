@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <FrameLayout
+        android:id="@+id/big_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextureView
+            android:id="@+id/camera_preview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            />
+        <ImageView
+            android:id="@+id/live_cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#ccc"
+            android:scaleType="centerCrop"
+            android:visibility="invisible"
+            />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="270dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="130dp">
+
+        <View
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="250dp"/>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:id="@+id/rl_right"
+            android:visibility="invisible"
+            tools:visibility="visible"
+            android:layout_height="250dp">
+
+        <TextureView
+            android:layout_width="match_parent"
+            android:layout_weight="1"
+            android:id="@+id/texture_right"
+            android:layout_height="250dp"/>
+
+            <ImageView
+                android:id="@+id/btn_close_link_mic"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:padding="5dp"
+                android:src="@mipmap/icon_live_close" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:id="@+id/iv_sound_control"
+                android:padding="5dp"
+                android:layout_alignParentBottom="true"
+                android:src="@drawable/sound_open_new"
+                android:layout_height="30dp"/>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/pk_container"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        android:layout_height="270dp"
+        android:background="@color/transparent"
+        android:layout_marginTop="130dp">
+
+        <RelativeLayout
+            android:id="@+id/left_container"
+            android:layout_width="0dp"
+            android:background="@color/transparent"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="20dp"
+            />
+
+        <RelativeLayout
+            android:id="@+id/right_container"
+            android:background="@color/transparent"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:layout_marginBottom="20dp">
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <com.yunbao.live.custom.MyFrameLayout3
+        android:id="@+id/small_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="120dp"
+        app:mfl3_ratio="0.25"
+        />
+
+</RelativeLayout>

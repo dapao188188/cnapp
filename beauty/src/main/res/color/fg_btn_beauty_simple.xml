@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 与 App 赛博风一致：未选中灰蓝，选中青色 -->
+    <item android:color="#8B93A7" android:state_checked="false" />
+    <item android:color="#00E5FF" android:state_checked="true" />
+</selector>

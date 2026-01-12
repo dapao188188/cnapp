@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fl_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:onClick="loginClick">
+
+    <com.yunbao.main.custom.CyberGlowBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null" />
+
+    <!-- 轻微暗化，提升文字对比度 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_user_home_header_overlay" />
+
+    <!-- 顶部返回栏固定不滚动 -->
+    <FrameLayout
+        android:id="@+id/fl_top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:paddingTop="19dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="46dp">
+
+            <ImageView
+                android:id="@+id/btn_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_centerVertical="true"
+                android:onClick="backClick"
+                android:padding="9dp"
+                android:background="@drawable/bg_start_close_circle"
+                android:src="@drawable/ic_user_home_back"
+                app:tint="@color/nav_text_checked" />
+
+        </RelativeLayout>
+
+    </FrameLayout>
+
+    <!-- 内容区可滚动：小屏也能滑到最下面（协议/按钮） -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="65dp"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="40dp"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+        <!-- LOGO和标题区域 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="60dp"
+            android:layout_marginRight="25dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <!-- LOGO -->
+            <FrameLayout
+                android:id="@+id/app_logo_container"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/app_logo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/ic_home_logo"
+                    android:contentDescription="@null"
+                    app:riv_oval="true"/>
+
+                <!-- 扫光层：用圆形裁剪，避免扫光越界 -->
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/app_logo_sweep"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:alpha="0"
+                    android:translationX="-200dp"
+                    android:src="@drawable/bg_logo_sweep"
+                    android:contentDescription="@null"
+                    app:riv_oval="true"/>
+
+            </FrameLayout>
+
+            <!-- APP名称：初遇 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="初遇"
+                android:textColor="@color/home_text_primary"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:includeFontPadding="false"
+                android:fontFamily="@font/home_title_font"/>
+
+            <!-- 副标题：有些故事，从初遇开始 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="有些故事，从初遇开始"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="16sp"
+                android:includeFontPadding="false"
+                android:fontFamily="@font/home_title_font6"/>
+
+            <!-- 文案：每一次相遇，都是故事的开始 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="每一次相遇，都是故事的开始"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="15sp"
+                android:fontFamily="@font/home_title_font6"
+                android:includeFontPadding="false"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tip"
+            android:layout_centerHorizontal="true"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="41dp"
+            android:layout_marginRight="25dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_home_card"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp">
+
+                <LinearLayout
+                    android:id="@+id/btn_choose_country"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:onClick="loginClick"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/country_code"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical|right"
+                        android:minWidth="40dp"
+                        android:text="+86"
+                        android:textColor="@color/nav_text_checked"
+                        android:fontFamily="@font/home_title_font"
+                        android:textSize="16sp" />
+
+                    <ImageView
+                        android:layout_width="12dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginLeft="5dp"
+                        android:adjustViewBounds="true"
+                        android:src="@drawable/ic_chevron_down"
+                        app:tint="@color/home_text_secondary" />
+
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/edit_phone"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="15dp"
+                    android:background="@null"
+                    android:gravity="center_vertical|left"
+                    android:textColorHint="@color/home_text_muted"
+                    android:hint="@string/login_input_phone"
+                    android:inputType="number"
+                    android:singleLine="true"
+                    android:textColor="@color/home_text_primary"
+                    android:fontFamily="@font/home_title_font"
+                    android:textCursorDrawable="@drawable/cursor_home_search"
+                    android:textColorHighlight="@color/nav_glow_cyan"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/nav_bar_stroke" />
+
+            <EditText
+                android:id="@+id/edit_pwd"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@null"
+                android:gravity="center_vertical|left"
+                android:hint="@string/login_input_pwd"
+                android:inputType="textPassword"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:singleLine="true"
+                android:textColor="@color/home_text_primary"
+                android:textColorHint="@color/home_text_muted"
+                android:fontFamily="@font/home_title_font"
+                android:textCursorDrawable="@drawable/cursor_home_search"
+                android:textColorHighlight="@color/nav_glow_cyan"
+                android:textSize="16sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/nav_bar_stroke" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/et_company"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:hint="@string/reg_input_company"
+                    android:maxLines="1"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="30dp"
+                    android:textColor="@color/textColor"
+                    android:textColorHint="@color/gray3"
+                    android:textSize="16sp" />
+
+                <ImageView
+                    android:id="@+id/iv_show_company_list"
+                    android:layout_width="25dp"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:layout_gravity="center_vertical|end"
+                    android:rotation="90"
+                    android:src="@mipmap/icon_arrow_right_4"
+                    android:onClick="loginClick"/>
+
+            </FrameLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#F3F3F3"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/btn_login"
+                android:layout_width="match_parent"
+                android:layout_height="33dp"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/bg_login_primary_btn"
+                android:enabled="false"
+                android:gravity="center"
+                android:onClick="loginClick"
+                android:text="轻轻一点，开启你的初遇"
+                android:textColor="@color/nav_text_checked"
+                android:textSize="16sp"
+                android:fontFamily="@font/home_title_font"
+                tools:enabled="true" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="15dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/btn_register"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:onClick="loginClick"
+                    android:text="@string/login_immediately_register"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/home_title_font"
+                    android:textSize="14sp" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/btn_forget_pwd"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:onClick="loginClick"
+                    android:text="@string/login_forget_pwd"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/home_title_font"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"
+            android:overScrollMode="never"
+            tools:layout_height="50dp"
+            android:visibility="gone"/>
+
+        <LinearLayout
+            android:id="@+id/group_login_tip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:layout_marginBottom="50dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/btn_login_check"
+                android:layout_width="24dp"
+                android:layout_height="30dp"
+                android:paddingLeft="5dp"
+                android:paddingTop="8dp"
+                android:paddingRight="5dp"
+                android:paddingBottom="8dp"
+                android:src="@mipmap/bg_login_check_0"
+                app:tint="@color/blue1" />
+
+            <TextView
+                android:id="@+id/login_tip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                tools:text="阅读并同意《注册协议》和《隐私政策》" />
+
+        </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</FrameLayout>

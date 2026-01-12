@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="115dp"
+    android:paddingLeft="14dp"
+    android:paddingRight="14dp"
+    android:layout_marginTop="10dp"
+    android:background="@drawable/bg_cyber_list_row"
+    >
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/avatar"
+        android:layout_width="84dp"
+        android:layout_height="84dp"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="15dp"
+        android:scaleType="centerCrop"
+        app:riv_corner_radius="10dp"
+        />
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:layout_toEndOf="@id/avatar"
+        android:ellipsize="end"
+        android:maxWidth="130dp"
+        android:singleLine="true"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:fontFamily="@font/home_title_font"
+        android:textSize="18sp"
+        android:text="哈哈哈"
+        />
+
+    <ImageView
+        android:id="@+id/sex"
+        android:layout_width="18dp"
+        android:layout_height="15dp"
+        android:layout_below="@id/name"
+        android:layout_toEndOf="@id/avatar"
+        />
+
+    <ImageView
+        android:id="@+id/level_anchor"
+        android:layout_width="30dp"
+        android:layout_height="15dp"
+        android:layout_alignTop="@id/sex"
+        android:layout_marginLeft="5dp"
+        android:layout_toRightOf="@id/sex"
+        />
+
+    <ImageView
+        android:id="@+id/level"
+        android:layout_width="30dp"
+        android:layout_height="15dp"
+        android:layout_alignTop="@id/sex"
+        android:layout_marginLeft="5dp"
+        android:layout_toRightOf="@id/level_anchor"
+        />
+
+    <TextView
+        android:id="@+id/sign"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_below="@id/sex"
+        android:layout_marginRight="80dp"
+        android:layout_toRightOf="@id/avatar"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/cyber_dialog_text_secondary"
+        android:textSize="12sp"
+        />
+
+    <com.yunbao.common.custom.MyRadioButton
+        android:id="@+id/btn_follow"
+        android:layout_width="wrap_content"
+        android:minWidth="44dp"
+        android:paddingLeft="7dp"
+        android:paddingRight="7dp"
+        android:layout_height="26dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:background="@drawable/bg_cyber_circle_btn"
+        android:button="@null"
+        android:textColor="@color/cyber_dialog_accent"
+        android:textSize="12sp"
+        />
+
+</RelativeLayout>

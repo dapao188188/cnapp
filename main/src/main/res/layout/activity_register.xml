@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fl_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:onClick="registerClick">
+
+    <com.yunbao.main.custom.CyberGlowBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null" />
+
+    <!-- 轻微暗化，提升文字对比度 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_user_home_header_overlay" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/view_title_cyber"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_home_card"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical"
+                    android:src="@drawable/ic_auth_phone"
+                    app:tint="@color/nav_text_checked" />
+
+                <LinearLayout
+                    android:id="@+id/btn_choose_country"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:onClick="registerClick"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/country_code"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical|right"
+                        android:minWidth="50dp"
+                        android:text="+86"
+                        android:textColor="@color/nav_text_checked"
+                        android:fontFamily="@font/home_title_font"
+                        android:textSize="16sp" />
+
+                    <ImageView
+                        android:layout_width="12dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginLeft="5dp"
+                        android:adjustViewBounds="true"
+                        android:src="@drawable/ic_chevron_down"
+                        app:tint="@color/home_text_secondary" />
+
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/edit_phone"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="5dp"
+                    android:background="@null"
+                    android:hint="@string/reg_input_phone"
+                    android:inputType="number"
+                    android:textColor="@color/home_text_primary"
+                    android:textColorHint="@color/home_text_muted"
+                    android:fontFamily="@font/home_title_font"
+                    android:textCursorDrawable="@drawable/cursor_home_search"
+                    android:textColorHighlight="@color/nav_glow_cyan"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/nav_bar_stroke" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical"
+                    android:src="@drawable/ic_auth_code"
+                    app:tint="@color/nav_text_checked" />
+
+                <EditText
+                    android:id="@+id/edit_code"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="15dp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="@string/reg_input_code"
+                    android:inputType="number"
+                    android:textColor="@color/home_text_primary"
+                    android:textColorHint="@color/home_text_muted"
+                    android:fontFamily="@font/home_title_font"
+                    android:textCursorDrawable="@drawable/cursor_home_search"
+                    android:textColorHighlight="@color/nav_glow_cyan"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/btn_code"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center_vertical"
+                    android:background="@drawable/bg_home_link_pill"
+                    android:gravity="center"
+                    android:onClick="registerClick"
+                    android:paddingLeft="12dp"
+                    android:paddingRight="12dp"
+                    android:text="@string/reg_get_code"
+                    android:textColor="@color/nav_text_checked"
+                    android:fontFamily="@font/home_title_font"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/nav_bar_stroke" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical"
+                    android:src="@drawable/ic_auth_phone"
+                    app:tint="@color/nav_text_checked" />
+
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="15dp">
+
+                    <EditText
+                        android:id="@+id/et_company"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:paddingStart="0dp"
+                        android:paddingEnd="30dp"
+                        android:textColor="@color/home_text_primary"
+                        android:textColorHint="@color/home_text_muted"
+                        android:textSize="16sp"
+                        android:maxLines="1"
+                        android:background="@null"
+                        android:hint="@string/reg_input_company" />
+
+                    <ImageView
+                        android:id="@+id/iv_show_company_list"
+                        android:layout_width="25dp"
+                        android:layout_height="wrap_content"
+                        android:adjustViewBounds="true"
+                        android:layout_gravity="center_vertical|end"
+                        android:src="@drawable/ic_chevron_down"
+                        android:onClick="registerClick"/>
+
+                </FrameLayout>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/nav_bar_stroke"
+                android:visibility="gone"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical"
+                    android:src="@drawable/ic_auth_lock"
+                    app:tint="@color/nav_text_checked" />
+
+                <EditText
+                    android:id="@+id/edit_pwd_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="15dp"
+                    android:background="@null"
+                    android:hint="@string/reg_input_pwd_1"
+                    android:inputType="textPassword"
+                    android:textColor="@color/home_text_primary"
+                    android:textColorHint="@color/home_text_muted"
+                    android:fontFamily="@font/home_title_font"
+                    android:textCursorDrawable="@drawable/cursor_home_search"
+                    android:textColorHighlight="@color/nav_glow_cyan"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/nav_bar_stroke" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical"
+                    android:src="@drawable/ic_auth_lock"
+                    app:tint="@color/nav_text_checked" />
+
+                <EditText
+                    android:id="@+id/edit_pwd_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="15dp"
+                    android:background="@null"
+                    android:hint="@string/reg_input_pwd_2"
+                    android:inputType="textPassword"
+                    android:textColor="@color/home_text_primary"
+                    android:textColorHint="@color/home_text_muted"
+                    android:fontFamily="@font/home_title_font"
+                    android:textCursorDrawable="@drawable/cursor_home_search"
+                    android:textColorHighlight="@color/nav_glow_cyan"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/nav_bar_stroke" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="20dp"
+            android:text="@string/phone_msg_tip"
+            android:textColor="@color/home_text_muted"
+            android:fontFamily="@font/home_title_font"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btn_register"
+            android:layout_width="match_parent"
+            android:layout_height="33dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginRight="30dp"
+            android:background="@drawable/bg_login_primary_btn"
+            android:enabled="false"
+            android:gravity="center"
+            android:onClick="registerClick"
+            android:text="@string/reg_register_and_login"
+            android:textColor="@color/nav_text_checked"
+            android:fontFamily="@font/home_title_font"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</FrameLayout>

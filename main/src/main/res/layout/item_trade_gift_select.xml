@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    tools:ignore="MissingConstraints">
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:includeFontPadding="false"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textSize="13sp"
+        tools:text="礼物名" />
+
+    <TextView
+        android:id="@+id/stock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/name"
+        android:layout_alignStart="@id/name"
+        android:layout_marginTop="4dp"
+        android:includeFontPadding="false"
+        android:textColor="@color/cyber_dialog_text_secondary"
+        android:textSize="12sp"
+        tools:text="可用：10" />
+
+    <TextView
+        android:id="@+id/btn_minus"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:background="@drawable/bg_glass_pill_btn"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="-"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/count"
+        android:layout_width="42dp"
+        android:layout_height="32dp"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/btn_minus"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textSize="13sp"
+        tools:text="0" />
+
+    <TextView
+        android:id="@+id/btn_plus"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/count"
+        android:background="@drawable/bg_glass_pill_btn"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="+"
+        android:textColor="@color/cyber_dialog_text_primary"
+        android:textSize="16sp" />
+
+</RelativeLayout>
+
+

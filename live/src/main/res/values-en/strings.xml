@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="matching_with_a_microphone">Aguardando correspondência para conexão de microfone...</string>
+    <string name="cancel">Cancelar</string>
+    <string name="dragon_ball">Esfera do Dragão</string>
+
+    <!-- BaMen (new skin) -->
+    <string name="bamen_stage_prepare">Prepare</string>
+    <string name="bamen_stage_fight">Engage</string>
+    <string name="bamen_stage_report">Report</string>
+    <string name="bamen_action_send">Deploy</string>
+
+    <string name="bamen_unit_infantry">Infantry</string>
+    <string name="bamen_unit_scout">Scout</string>
+    <string name="bamen_unit_machinegun">Gunner</string>
+    <string name="bamen_unit_sniper">Sniper</string>
+    <string name="bamen_unit_armor">Armor</string>
+    <string name="bamen_unit_cavalry">Rider</string>
+    <string name="bamen_unit_special">Special Ops</string>
+    <string name="bamen_unit_heavy">Heavy</string>
+    <string name="bamen_report">Report</string>
+    <!-- Game result dialog -->
+    <string name="game_total_value">Total value</string>
+    <string name="game_profit_loss">Profit/Loss</string>
+</resources>

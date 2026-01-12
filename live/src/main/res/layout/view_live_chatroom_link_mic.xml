@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/voice_link_mic_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/bg_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        tools:src="@mipmap/bg_live_voice" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:id="@+id/rl_ava_container"
+        android:layout_marginTop="120dp"
+        android:layout_height="wrap_content">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/avatar"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_centerHorizontal="true"
+            android:scaleType="centerCrop"
+            app:riv_oval="true"
+            android:clickable="false"
+            android:focusableInTouchMode="false"
+            android:focusable="false" />
+
+        <!--<ImageView
+            android:id="@+id/iv_cover"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/half_black"
+            android:visibility="gone"
+            tools:visibility="visible"/>-->
+
+        <TextView
+            android:id="@+id/tv_online"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/half_black"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:gravity="center"
+            tools:visibility="visible"/>
+
+        <TextView
+            android:layout_width="45dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_online"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/half_black"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="房主" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/group_preview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="180dp"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_alignBottom="@id/group_linkmic"
+            android:layout_alignParentTop="true">
+
+            <TextureView
+                android:id="@+id/camera_preview_0"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </FrameLayout>
+
+
+        <com.yunbao.common.custom.MyLinearLayout6
+            android:id="@+id/group_linkmic"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:mll_ratio="0.66667"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <com.yunbao.common.custom.MyFrameLayout2
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@mipmap/ic_live_voice_6"
+                        />
+                    <!--                    <ImageView-->
+                    <!--                        android:id="@+id/cover_0"-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="match_parent"-->
+                    <!--                        android:scaleType="centerCrop" />-->
+                </com.yunbao.common.custom.MyFrameLayout2>
+
+                <com.yunbao.common.custom.MyFrameLayout2
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <TextureView
+                        android:id="@+id/camera_preview_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <ImageView
+                        android:id="@+id/cover_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop" />
+                </com.yunbao.common.custom.MyFrameLayout2>
+
+                <com.yunbao.common.custom.MyFrameLayout2
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <TextureView
+                        android:id="@+id/camera_preview_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <ImageView
+                        android:id="@+id/cover_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop" />
+                </com.yunbao.common.custom.MyFrameLayout2>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <com.yunbao.common.custom.MyFrameLayout2
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <TextureView
+                        android:id="@+id/camera_preview_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <ImageView
+                        android:id="@+id/cover_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop" />
+                </com.yunbao.common.custom.MyFrameLayout2>
+
+                <com.yunbao.common.custom.MyFrameLayout2
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <TextureView
+                        android:id="@+id/camera_preview_4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <ImageView
+                        android:id="@+id/cover_4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop" />
+                </com.yunbao.common.custom.MyFrameLayout2>
+
+                <com.yunbao.common.custom.MyFrameLayout2
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <TextureView
+                        android:id="@+id/camera_preview_5"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <ImageView
+                        android:id="@+id/cover_5"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop" />
+
+                </com.yunbao.common.custom.MyFrameLayout2>
+
+            </LinearLayout>
+
+
+        </com.yunbao.common.custom.MyLinearLayout6>
+
+    </RelativeLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="100dp"
+        android:layout_marginTop="160dp" />
+
+</FrameLayout>

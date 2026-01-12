@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 边缘暗角，舞台聚焦中间 -->
+    <gradient
+        android:type="radial"
+        android:centerX="0.5"
+        android:centerY="0.55"
+        android:gradientRadius="460dp"
+        android:startColor="#00000000"
+        android:endColor="#66000000" />
+    <corners android:radius="20dp" />
+</shape>
+
+

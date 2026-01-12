@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 简洁“转盘”线稿：可 tint 成霓虹色，避免土味贴图 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,4.8a7.2,7.2 0,1 1,0 14.4a7.2,7.2 0,1 1,0 -14.4z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,7.0v10.0M7.0,12.0h10.0M8.6,8.6l6.8,6.8M15.4,8.6l-6.8,6.8" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,11.1a0.9,0.9 0,1 1,0 1.8a0.9,0.9 0,1 1,0 -1.8z" />
+</vector>
+
+

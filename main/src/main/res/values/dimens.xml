@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 底部导航栏尺寸 -->
+    <dimen name="bottom_nav_height">80dp</dimen>
+    <dimen name="bottom_nav_margin">16dp</dimen>
+    <dimen name="bottom_nav_corner">24dp</dimen>
+    <dimen name="bottom_nav_elevation">8dp</dimen>
+
+    <!-- 内容区域预留（避免被底部导航遮挡）：80dp(高度)+16dp(外边距) -->
+    <dimen name="bottom_nav_space">96dp</dimen>
+
+    <!-- 中间开播按钮向上凸起（沿用演示值；不改 TabButton 结构，仅用于 marginTop） -->
+    <dimen name="start_button_margin_top">-10dp</dimen>
+
+    <!-- 首页新风格尺寸 -->
+    <dimen name="home_space_s">8dp</dimen>
+    <dimen name="home_space_m">12dp</dimen>
+    <dimen name="home_space_l">16dp</dimen>
+    <dimen name="home_radius_m">14dp</dimen>
+    <dimen name="home_radius_l">18dp</dimen>
+    <dimen name="home_card_stroke">1dp</dimen>
+</resources>
+
+

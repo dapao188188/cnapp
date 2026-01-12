@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="5dp"
+    android:paddingRight="5dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/banner_wrap"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginTop="7dp"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="@dimen/home_radius_l"
+        app:cardElevation="0dp"
+        app:cardPreventCornerOverlap="true">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_home_banner_card"
+            android:padding="1dp"
+            android:clipToOutline="true">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <com.youth.banner.Banner
+                    android:id="@+id/banner"
+                    android:visibility="gone"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:indicator_drawable_selected="@drawable/bg_banner_indicator_selected"
+                    app:indicator_drawable_unselected="@drawable/bg_banner_indicator_unselected"
+                    app:delay_time="3200"
+                    app:image_scale_type="center_crop"
+                    app:indicator_height="6dp"
+                    app:indicator_margin="8dp"
+                    app:indicator_width="14dp" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_dialog_2"
+        android:orientation="vertical"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_class"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never" />
+
+        <FrameLayout
+            android:layout_width="50dp"
+            android:layout_height="3dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/bg_main_mall_scroll_0">
+
+            <View
+                android:id="@+id/scroll_indicator"
+                android:layout_width="25dp"
+                android:layout_height="3dp"
+                android:background="@drawable/bg_main_mall_scroll_1" />
+
+
+        </FrameLayout>
+    </LinearLayout>
+
+
+</LinearLayout>
